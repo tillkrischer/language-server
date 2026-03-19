@@ -1,4 +1,4 @@
-import { LanguageName, Source } from '@cucumber/language-service'
+import { LanguageName, Source } from '@tillkrischer/cucumber-language-service'
 
 import { extname, Files } from './Files.js'
 
@@ -12,6 +12,7 @@ export const glueExtByLanguageName: Record<LanguageName, string[]> = {
   python: ['.py'],
   rust: ['.rs'],
   go: ['.go'],
+  scala: ['.scala'],
 }
 
 type ExtLangEntry = [string, LanguageName]

@@ -41,6 +41,18 @@ Cucumber Language Server is [available on npm](https://www.npmjs.com/package/@cu
 npm install @cucumber/language-server
 ```
 
+### Custom tarball build
+
+This fork also publishes installable GitHub release tarballs that bundle the custom
+`@tillkrischer/cucumber-language-service` build with the scenario outline go-to-definition fix.
+
+```console
+npm install -g "https://github.com/tillkrischer/language-server/releases/download/language-server-v1.7.0-till.2/tillkrischer-cucumber-language-server-1.7.0-till.2.tgz"
+```
+
+This installs the `cucumber-language-server` binary globally, which can be used by Neovim,
+VS Code alternatives, and other LSP clients.
+
 ### Settings
 
 The LSP client can provide settings to the server, but the server provides [reasonable defaults](https://github.com/cucumber/language-server/blob/main/src/CucumberLanguageServer.ts) (see `defaultSettings`) if the client does not
